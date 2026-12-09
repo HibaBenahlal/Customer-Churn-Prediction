@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+.env
+.env.*
+.streamlit/secrets.toml
+*.log
+models/*.joblib
+WA_Fn-UseC_-Telco-Customer-Churn.csv
+

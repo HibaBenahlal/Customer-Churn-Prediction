@@ -1,0 +1,47 @@
+,coefficient
+numeric__tenure,-1.2552019564996588
+categorical__Contract_Two year,-0.7594016481873331
+categorical__InternetService_Fiber optic,0.6480272787442809
+categorical__InternetService_DSL,-0.6436422353595327
+numeric__MonthlyCharges,-0.6011680689420495
+categorical__Contract_Month-to-month,0.5859982070372988
+numeric__TotalCharges,0.5325916799551578
+categorical__PaperlessBilling_No,-0.33073472389076236
+categorical__DeviceProtection_No internet service,-0.29295497043014795
+categorical__OnlineSecurity_No internet service,-0.29295497043014795
+categorical__InternetService_No,-0.29295497043014795
+categorical__OnlineBackup_No internet service,-0.29295497043014795
+categorical__TechSupport_No internet service,-0.29295497043014795
+categorical__StreamingTV_No internet service,-0.29295497043014795
+categorical__StreamingMovies_No internet service,-0.29295497043014795
+categorical__MultipleLines_No,-0.27142891351137444
+categorical__Dependents_Yes,-0.25618291135223925
+categorical__SeniorCitizen_0,-0.21764610483983335
+categorical__StreamingMovies_Yes,0.2122696891886155
+categorical__StreamingTV_Yes,0.21192240962091702
+categorical__PaymentMethod_Credit card (automatic),-0.2085833788318537
+categorical__StreamingMovies_No,-0.20788464580386318
+categorical__StreamingTV_No,-0.20753736623616992
+categorical__PaymentMethod_Electronic check,0.20558511287748646
+categorical__PaymentMethod_Bank transfer (automatic),-0.18029614993536874
+categorical__OnlineSecurity_No,0.1655495371349406
+categorical__OnlineSecurity_Yes,-0.16116449375019684
+categorical__PhoneService_Yes,-0.15806471710265785
+categorical__gender_Female,-0.1552301570844442
+categorical__Partner_No,-0.15503554905996492
+categorical__TechSupport_No,0.14131957444690146
+categorical__TechSupport_Yes,-0.13693453106215714
+categorical__Partner_Yes,-0.13353437798543105
+categorical__gender_Male,-0.1333397699609643
+categorical__PhoneService_No,-0.13050520994274106
+categorical__MultipleLines_No phone service,-0.13050520994274106
+categorical__Contract_One year,-0.11516648589538148
+categorical__MultipleLines_Yes,0.11336419640871254
+categorical__PaymentMethod_Mailed check,-0.10527551115566597
+categorical__SeniorCitizen_1,-0.07092382220556626
+categorical__PaperlessBilling_Yes,0.04216479684537219
+categorical__OnlineBackup_No,0.04150046575042003
+categorical__OnlineBackup_Yes,-0.03711542236567788
+categorical__Dependents_No,-0.032387015693160194
+categorical__DeviceProtection_Yes,0.030806322216529236
+categorical__DeviceProtection_No,-0.026421278831773126
